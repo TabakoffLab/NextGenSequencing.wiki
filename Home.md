@@ -19,5 +19,6 @@ Rat Liver
 Mouse Brain
 -----------
 1. ILS and ISS
-  1. Total RNA
+  1. [[ILS and ISS Brain Total RNA]]
+  e. Small RNA
 
