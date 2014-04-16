@@ -1,7 +1,7 @@
 #RNA Extraction
 Whole liver RNA was extracted from samples from males of the BN-Lx and SHR strains by Yinni Yu in February of 2014.
 
-need to gather more information from Jenny on protocals and such
+need to gather more information from Jenny on protocols and such
 
 #Library Preparation
 
@@ -32,12 +32,16 @@ Questions that for Jenny:
 
 
 
-#Beckman Coulter Data
+#Total RNA From Beckman Coulter Data
 Data were received on 3/25/14 via external drive.  
-Initial Code/Results: [[Beckman Liver Trial]]
+Initial Code/Results: [[BNLx and SHR Liver Total RNA from Beckman]]
 
 Note: the samples for total RNA sequencing include A-tail control and ligation control. Please look for these readouts when performing QC. 
 
-#Genomic Core at UCD
+#Total RNA From Genomic Core at UCD
 Data were received on 4/1/14  
 Initial Code/Results: [[BNLx and SHR Liver Total RNA From UCD]]
+
+#Small RNA From Genomic Core at UCD
+Data were received on 4/1/14  
+Initial Code/Results: [[BNLx and SHR Liver Small RNA]]
