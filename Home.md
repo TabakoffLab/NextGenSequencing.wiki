@@ -11,9 +11,10 @@ Rat Brain
 
 Rat Liver
 ----------
-1. BNLx and SHR
-  1. [[BNLx and SHR Liver Total RNA]]
-  2. [[BNLx and SHR Liver Small RNA]]
+1. [[BNLx and SHR Liver]]
+  1. [[BNLx and SHR Liver Total RNA from Beckman]]
+  2. [[BNLx and SHR Liver Total RNA From UCD]]
+  3. [[BNLx and SHR Liver Small RNA]]
 
 Mouse Brain
 -----------
