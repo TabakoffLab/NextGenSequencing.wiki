@@ -1,1 +1,22 @@
-Welcome to the NextGenSequencing wiki!
+This Wiki contains information/code for high throughput sequencing experiments in the laboratories of Dr. Boris Tabakoff and Dr. Paula Hoffman.
+
+Rat Brain
+---------
+1. BNLx and SHR
+  1. Total RNA
+  2. PolyA+ RNA
+  3. Small RNA
+2. HXB2 and HXB25
+  1. Total RNA
+
+Rat Liver
+----------
+1. BNLx and SHR
+  1. [[BNLx and SHR Liver Total RNA]]
+  2. [[BNLx and SHR Liver Small RNA]]
+
+Mouse Brain
+-----------
+1. ILS and ISS
+  1. Total RNA
+
