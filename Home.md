@@ -20,5 +20,5 @@ Mouse Brain
 -----------
 1. ILS and ISS
   1. [[ILS and ISS Brain Total RNA]]
-  e. Small RNA
+  2. Small RNA
 
