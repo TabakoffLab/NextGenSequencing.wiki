@@ -1,5 +1,3 @@
-Information taken from processingRawReads.txt
-
 Initial Quality Control of Liver RNA-Seq Reads From Beckman (received 3/25/14)
 =========================
 * 2 liver ribosomal RNA depleted total RNA samples, BN-Lx3 and SHR1
