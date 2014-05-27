@@ -16,6 +16,12 @@ Rat Liver
   2. [[BNLx and SHR Liver Total RNA From UCD]]
   3. [[BNLx and SHR Liver Small RNA]]
 
+Rat Heart (Left Ventricle)
+-------------------------
+1. BNLx and SHR Heart  
+  1. [[BNLx and SHR Heart total RNA]]
+  2. BNLx and SHR Heart Small RNA
+
 Mouse Brain
 -----------
 1. ILS and ISS
