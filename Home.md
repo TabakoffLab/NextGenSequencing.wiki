@@ -3,24 +3,27 @@ This Wiki contains information/code for high throughput sequencing experiments i
 Rat Brain
 ---------
 1. BNLx and SHR
-  1. Total RNA
-  2. PolyA+ RNA
-  3. Small RNA
+  1. Total RNA - Males
+  2. Total RNA - Females
+  3. PolyA+ RNA - Males
+  4. Small RNA - Males
+  5. Small RNA - Females
 2. HXB2 and HXB25
-  1. Total RNA
+  1. Total RNA - Males
+  2. Small RNA - Males
 
 Rat Liver
 ----------
 1. [[BNLx and SHR Liver]]
-  1. [[BNLx and SHR Liver Total RNA from Beckman]]
-  2. [[BNLx and SHR Liver Total RNA From UCD]]
-  3. [[BNLx and SHR Liver Small RNA]]
+  1. [[BNLx and SHR Liver Total RNA from Beckman]]- Males
+  2. [[BNLx and SHR Liver Total RNA From UCD]] - Males
+  3. [[BNLx and SHR Liver Small RNA]] - Males
 
 Rat Heart (Left Ventricle)
 -------------------------
 1. BNLx and SHR Heart  
-  1. [[BNLx and SHR Heart total RNA]]
-  2. BNLx and SHR Heart Small RNA
+  1. [[BNLx and SHR Heart total RNA]] - Males
+  2. BNLx and SHR Heart Small RNA - Males
 
 Mouse Brain
 -----------
