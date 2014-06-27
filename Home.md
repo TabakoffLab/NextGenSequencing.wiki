@@ -5,7 +5,7 @@ Rat Brain
 1. BNLx and SHR
   1. [[BNLx and SHR Brain Total RNA]] - Males
   2. Total RNA - Females
-  3. PolyA+ RNA - Males
+  3. [[BNLx and SHR Brain PolyA RNA]] - Males
   4. Small RNA - Males
   5. Small RNA - Females
 2. HXB2 and HXB25
