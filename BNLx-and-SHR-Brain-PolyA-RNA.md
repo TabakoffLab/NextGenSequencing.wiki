@@ -127,9 +127,9 @@ qsub -q smp /home/data/saba/BNLx.SHR.Brain.polyARNA/programs/countByChrom.brain.
 
 
 
-![boxplot by chrom](https://github.com/TabakoffLab/NextGenSeqencing/raw/master/BNLx.SHR.Brain.polyA/programs/figure/unnamed-chunk-8.png)
+![boxplot by chrom](https://github.com/TabakoffLab/NextGenSequencing/raw/master/BNLx.SHR.Brain.polyARNA/programs/figure/unnamed-chunk-8.png)
 
-![dendrogram for pct aligns](https://github.com/TabakoffLab/NextGenSeqencing/raw/master/BNLx.SHR.Brain.polyA/programs/figure/unnamed-chunk-9.png) 
+![dendrogram for pct aligns](https://github.com/TabakoffLab/NextGenSequencing/raw/master/BNLx.SHR.Brain.polyARNA/programs/figure/unnamed-chunk-9.png) 
 
 
 7. Generate BigWig Files - DONE
