@@ -5,8 +5,12 @@ BN-Lx and SHR Female Brain Total RNA RNA-Seq
 * ribosomal RNA depleted total RNA
 * 2X100 reads using the stranded protocol
 * sequencing done by Beckman Coulter Genomics - received June 18th, 2014
-* synthetic spike-in were added to each sample (SHR1, SHR3, BNLx2, and BNLx4 have mix 1; SHR2, SHR4, BNLx1, and BNLx3 have mix 2)
-* Information regarding the spike-ins can be found here: http://products.invitrogen.com/ivgn/product/4456739
+  * sequenced on HiSeq2500 (rapid runs)
+  * each sample was pooled with a sample from the opposite strain and each pool was put into two lanes of the HiSeq2500
+* synthetic spike-in were added to each sample
+  * SHR1, SHR3, BNLx2, and BNLx4 have mix 1; SHR2, SHR4, BNLx1, and BNLx3 have mix 2
+  * 4 microliters of 1:100 diluted spikes were add after RNA extraction but before rRNA-depletion
+  * Information regarding the spike-ins can be found here: http://products.invitrogen.com/ivgn/product/4456739
 
 1. Unzip Files 
 ---------------
@@ -98,6 +102,52 @@ Average Number of Paired End Reads Per Sample After Trimming: 121,284,185
 ```
 qsub -q smp /home/data/saba/BNLx.SHR.Brain.Females.totalRNA/programs/alignTo.rRNA.femaleBrain.sh
 ```
+**move files**
+```
+get SHR1.rRNA/align_summary.txt rRNA.summary.SHR1.txt
+get SHR2.rRNA/align_summary.txt rRNA.summary.SHR2.txt
+get SHR3.rRNA/align_summary.txt rRNA.summary.SHR3.txt
+get SHR4.rRNA/align_summary.txt rRNA.summary.SHR4.txt
+get BNLx1.rRNA/align_summary.txt rRNA.summary.BNLx1.txt
+get BNLx2.rRNA/align_summary.txt rRNA.summary.BNLx2.txt
+get BNLx3.rRNA/align_summary.txt rRNA.summary.BNLx3.txt
+get BNLx4.rRNA/align_summary.txt rRNA.summary.BNLx4.txt
+```
+
+Proportion of Reads Aligned to rRNA
+-----------------------------------
+
+
+
+| Sample | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
+|:------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
+| BNLx1  |                125,313,193                |                               6,050,278                               |                    4.8%                     |                  119,262,915                   |
+| BNLx2  |                134,874,303                |                              15,043,918                               |                    11.2%                    |                  119,830,385                   |
+| BNLx3  |                129,251,687                |                              16,080,441                               |                    12.4%                    |                  113,171,246                   |
+| BNLx4  |                101,953,751                |                               4,891,544                               |                    4.8%                     |                   97,062,207                   |
+|  SHR1  |                120,229,520                |                               3,224,820                               |                    2.7%                     |                  117,004,700                   |
+|  SHR2  |                 98,080,359                |                              10,168,864                               |                    10.4%                    |                   87,911,495                   |
+|  SHR3  |                125,163,318                |                               2,556,359                               |                    2.0%                     |                  122,606,959                   |
+|  SHR4  |                135,407,350                |                               3,074,718                               |                    2.3%                     |                  132,332,632                   |
+
+
+**Total Number of Paired End Reads After Eliminating rRNA Aligned Reads:** 909,182,539  
+**Average Number of Paired End Reads Per Sample After Eliminating rRNA Aligned Reads:** 113,647,817  
+**Average Percent of Paired End Reads Eliminated Due to Alignment to rRNA:** 6.0%  
+
+
+6.  Convert unmapped.bam file into fastq files - DONE
+-----------------------------------------------
+```
+qsub -q smp /home/data/saba/BNLx.SHR.Brain.Females.totalRNA/programs/convertToFastQ.female.brain.sh
+```
+
+7. Align to strain-specific genome - RUNNING (started 7/18/14)
+---------------
+```
+qsub -q smp /home/data/saba/BNLx.SHR.Brain.Females.totalRNA/programs/tophatAlign.female.brain.sh
+```
+
 
 ***STOPPED HERE***
 
