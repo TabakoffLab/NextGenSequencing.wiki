@@ -8,9 +8,12 @@ Rat Brain
   3. [[BNLx and SHR Brain PolyA RNA]] - Males
   4. Small RNA - Males
   5. Small RNA - Females
-2. HXB2 and HXB25
+2. HXB/BXH Recombinant Inbred Panel
   1. Total RNA - Males
+    * HXB2 and HXB25
   2. Small RNA - Males
+    * HXB2 and HXB25
+    * BXH12, HXB2, HXB7, HXB13, HXB17, HXB25, HXB27, and SHR (2 each)
 
 Rat Liver
 ----------
