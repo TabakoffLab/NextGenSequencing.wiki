@@ -4,35 +4,42 @@ This Wiki contains information/code for high throughput sequencing experiments i
 
 Rat Brain
 ---------
-1. BNLx and SHR
+1. BNLx and SHR - From Printz
   1. [[BNLx and SHR Brain Total RNA]] - Males
-  2. [[BNLx and SHR Female Brain Total RNA]]
-  3. [[BNLx and SHR Brain PolyA RNA]] - Males
-  4. Small RNA - Males
-  5. Small RNA - Females
-2. HXB/BXH Recombinant Inbred Panel
+  2. [[BNLx and SHR Brain PolyA RNA]] - Males
+  3. Small RNA - Males
+2. HXB/BXH Recombinant Inbred Panel - Bred at UCD
   1. Total RNA - Males
     * HXB2 and HXB25
   2. Small RNA - Males
     * HXB2 and HXB25
-    * BXH12, HXB2, HXB7, HXB13, HXB17, HXB25, HXB27, and SHR (2 each)
+3. HXB/BXH Recombinant Inbred Panel - From Pravenec
+  1. Total RNA - Males
+    * [[HXB BXH RI Panel Brain Batch 1 (Total RNA)]]
+  2. Total RNA - Females
+    * [[BNLx and SHR Female Brain Total RNA]]
+  3. Small RNA - Males
+    * Batch 1 - BXH12, HXB2, HXB7, HXB13, HXB17, HXB25, HXB27, and SHR (2 each)
+  4. Small RNA - Females
+    * BNLx and SHR
+
 
 Rat Liver
 ----------
-1. [[BNLx and SHR Liver]]
+1. [[BNLx and SHR Liver]] - From Printz
   1. [[BNLx and SHR Liver Total RNA from Beckman]]- Males
   2. [[BNLx and SHR Liver Total RNA From UCD]] - Males
   3. [[BNLx and SHR Liver Small RNA]] - Males
 
 Rat Heart (Left Ventricle)
 -------------------------
-1. BNLx and SHR Heart  
+1. HXB/BXH Recombinant Inbred Panel - From Pravenec  
   1. [[BNLx and SHR Heart total RNA]] - Males
   2. BNLx and SHR Heart Small RNA - Males
 
 Mouse Brain
 -----------
-1. ILS and ISS
+1. ILS and ISS - bred at UCD
   1. [[ILS and ISS Brain Total RNA]]
   2. Small RNA
 
