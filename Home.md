@@ -16,6 +16,7 @@ Rat Brain
 3. HXB/BXH Recombinant Inbred Panel - From Pravenec
   1. Total RNA - Males
     * [[HXB BXH RI Panel Brain Batch 1 (Total RNA)]]
+    * [[HXB BXH RI Panel Brain Batch 2 (Total RNA)]]
   2. Total RNA - Females
     * [[BNLx and SHR Female Brain Total RNA]]
   3. Small RNA - Males
