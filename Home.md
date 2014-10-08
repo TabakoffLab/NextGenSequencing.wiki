@@ -5,7 +5,7 @@ This Wiki contains information/code for high throughput sequencing experiments i
 Rat Brain
 ---------
 1. BNLx and SHR - From Printz
-  1. [[BNLx and SHR Brain Total RNA]] - Males
+  1. [BNLx and SHR Brain Total RNA](BNLx and SHR Brain Total RNA (HOME)) - Males
   2. [[BNLx and SHR Brain PolyA RNA]] - Males
   3. Small RNA - Males
 2. HXB/BXH Recombinant Inbred Panel - Bred at UCD
