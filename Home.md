@@ -1,6 +1,7 @@
 This Wiki contains information/code for high throughput sequencing experiments in the laboratories of Dr. Boris Tabakoff and Dr. Paula Hoffman.
 
-[[By Sample Summary of RNASeq Data]]
+[[By Sample Summary of RNASeq Data]]  
+[[Summary of Current Status of Long RNA]]
 
 Rat Brain
 ---------
