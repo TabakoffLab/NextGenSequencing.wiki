@@ -1,3 +1,5 @@
+Last updated 3pm 12/18/14 by LS
+
 Rat Brain
 ---------
 1. Total RNA - BNLx and SHR Males (Printz)
