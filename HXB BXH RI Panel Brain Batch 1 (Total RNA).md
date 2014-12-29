@@ -112,12 +112,15 @@ Total Number of Paired End Reads After Trimming: 2,346,472,757
 Total Number of Read Fragments After Trimming:  4,692,945,514  
 Average Number of Paired End Reads Per Sample After Trimming: 146,654,547  
 
-5. Align to ribosomal RNA - RUNNING
+5. Align to ribosomal RNA - DONE
 ---------------------------
 ```
-qsub -q smp /storage/saba/Rat.RI.Brain.totalRNA.batch1/programs/alignTo.rRNA.heart.19Sep14.sh
-qsub -q smp /storage/saba/Rat.RI.Brain.totalRNA.batch1/programs/alignTo.rRNA.heart.19Sep14.v2.sh
+qsub -q smp /storage/saba/Rat.RI.Brain.totalRNA.batch1/programs/alignTo.rRNA.batch1.10Oct14.sh
+qsub -q smp /storage/saba/Rat.RI.Brain.totalRNA.batch1/programs/alignTo.rRNA.batch1.10Oct14.HXB27.sh
 qsub -q smp /storage/saba/Rat.RI.Brain.totalRNA.batch1/programs/alignTo.rRNA.heart.30Sep14.BXH12_2.sh
+qsub -q smp /storage/saba/Rat.RI.Brain.totalRNA.batch1/programs/alignTo.rRNA.batch1.13Oct14.HXB7_2.sh
+
+
 ```
 **move files**
 
@@ -131,16 +134,22 @@ This batch was only subjected to 1 wash with riboZero.  The next batch received 
 
 | Sample  | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-| BXH12_1 |                154,355,905                |                               6,016,371                               |                    3.9%                     |                  148,339,534                   |
-| HXB13_1 |                133,383,168                |                              16,425,528                               |                    12.3%                    |                  116,957,640                   |
-| HXB13_2 |                130,623,129                |                              79,249,908                               |                    60.7%                    |                   51,373,221                   |
-| HXB17_1 |                129,823,419                |                              40,737,282                               |                    31.4%                    |                   89,086,137                   |
-| HXB17_2 |                202,651,228                |                              33,635,267                               |                    16.6%                    |                  169,015,961                   |
-| HXB2_1  |                101,161,794                |                               2,008,352                               |                    2.0%                     |                   99,153,442                   |
-| HXB2_2  |                123,382,337                |                               9,008,501                               |                    7.3%                     |                  114,373,836                   |
-| HXB25_1 |                113,311,224                |                              13,964,653                               |                    12.3%                    |                   99,346,571                   |
-| HXB25_2 |                175,003,648                |                               8,798,242                               |                    5.0%                     |                  166,205,406                   |
-| HXB7_1  |                126,903,160                |                              11,180,339                               |                    8.8%                     |                  115,722,821                   |
+|  SHR_1  |                152,741,002                |                               13,460,593                              |                    8.8%                     |                  139,280,409                   |
+|  SHR_2  |                167,373,928                |                                4,291,567                              |                    2.6%                     |                  163,082,361                   |
+| BXH12_1 |                154,355,905                |                                6,016,371                              |                    3.9%                     |                  148,339,534                   |
+| BXH12_2 |                184,871,370                |                              125,338,475                              |                    67.8%                    |                   59,532,895                   |
+| HXB13_1 |                133,383,168                |                               16,425,528                              |                    12.3%                    |                  116,957,640                   |
+| HXB13_2 |                130,623,129                |                               79,249,908                              |                    60.7%                    |                   51,373,221                   |
+| HXB17_1 |                129,823,419                |                               40,737,282                              |                    31.4%                    |                   89,086,137                   |
+| HXB17_2 |                202,651,228                |                               33,635,267                              |                    16.6%                    |                  169,015,961                   |
+| HXB2_1  |                101,161,794                |                                2,008,352                              |                    2.0%                     |                   99,153,442                   |
+| HXB2_2  |                123,382,337                |                                9,008,501                              |                    7.3%                     |                  114,373,836                   |
+| HXB25_1 |                113,311,224                |                               13,964,653                              |                    12.3%                    |                   99,346,571                   |
+| HXB25_2 |                175,003,648                |                                8,798,242                              |                    5.0%                     |                  166,205,406                   |
+| HXB27_1 |                118,461,480                |                               12,460,389                              |                    10.5%                    |                  106,001,091                   |
+| HXB27_2 |                139,838,637                |                               15,049,365                              |                    10.8%                    |                  124,789,272                   |
+| HXB7_1  |                126,903,160                |                               11,180,339                              |                    8.8%                     |                  115,722,821                   |
+| HXB7_2  |                192,587,328                |                               30,127,919                              |                    15.6%                    |                  162,459,409                   |
 
 
 6.  Convert unmapped.bam file into fastq files - RUNNING
