@@ -1,4 +1,4 @@
-Last updated 4pm 12/29/14 by LS
+Last updated 10 am 01/05/15 by LS
 
 Rat Brain
 ---------
@@ -8,11 +8,12 @@ Rat Brain
   * CURRENT STATUS - Ensembl guided transcriptome reconstruction is done, but we are looking at pseudogenes for possible masking.
 3. Total RNA - HXB2 and HXB25 Males (UCD)
 4. Total RNA - RI Batch 1 Males (Pravenec)
-  * CURRENT STATUS - converting unmapped.bam to fastQ (samples remaining: BXH12_2.v2, HXB25_2, HXB27_1, HXB27_2, HXB7_1, HXB7_2, SHR_1, SHR_2)
+  * CURRENT STATUS - converting unmapped.bam to fastQ (samples remaining: HXB27_1, HXB7_2, SHR_1). There was an error running the program the first time, so currently I am only running SHR_1.
 5. Total RNA - RI Batch 2 Males (Pravenec)
-  * CURRENT STATUS - trimming reads (samples remaining: SHR_1/L002)
+  * CURRENT STATUS - aligning to rRNA (samples remaining: ALL)
 6. Total RNA - RI Batch 3 Males (Pravenec)
-  * CURRENT STATUS - trimming reads (samples remaining: BXH13_1, BXH8_1, BXH3_1, BXH3_2, BXH9_1, BXH9_2, BXH10_1, BXH10_2, BXH5_1, SHR_1, BXH11_1, BXH11_2, BXH6_1, BXH6_2)
+  * CURRENT STATUS - aligning to rRNA (samples remaining: ALL)
+  * CURRENT STATUS - counting trimmed reads
 7. Total RNA - BNLx and SHR Females
   * CURRENT STATUS - finished sailfish quantitation of ensembl genes.
 
