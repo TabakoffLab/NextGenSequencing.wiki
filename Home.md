@@ -40,7 +40,7 @@ Rat Heart (Left Ventricle)
 -------------------------
 1. HXB/BXH Recombinant Inbred Panel - From Pravenec  
   1. [[BNLx and SHR Heart total RNA]] - Males
-  2. BNLx and SHR Heart Small RNA - Males
+  2. [[BNLx and SHR Heart Small RNA]] - Males
 
 Mouse Brain
 -----------
