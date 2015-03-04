@@ -23,6 +23,8 @@ Rat Brain
     * [[BNLx and SHR Female Brain Total RNA]]
   3. Small RNA - Males
     * [[HXB BXH RI Panel Brain Batch 1 (small RNA)]]
+    * [[HXB BXH RI Panel Brain Batch 2 (small RNA)]]
+    * [[HXB BXH RI Panel Brain Batch 3 (small RNA)]]
   4. Small RNA - Females
     * BNLx and SHR
 
