@@ -22,7 +22,7 @@ Rat Brain
   2. Total RNA - Females
     * [[BNLx and SHR Female Brain Total RNA]]
   3. Small RNA - Males
-    * Batch 1 - BXH12, HXB2, HXB7, HXB13, HXB17, HXB25, HXB27, and SHR (2 each)
+    * [[HXB BXH RI Panel Brain Batch 1 (small RNA)]]
   4. Small RNA - Females
     * BNLx and SHR
 
