@@ -26,7 +26,7 @@ Rat Brain
     * [[HXB BXH RI Panel Brain Batch 2 (small RNA)]]
     * [[HXB BXH RI Panel Brain Batch 3 (small RNA)]]
   4. Small RNA - Females
-    * BNLx and SHR
+    * [[BNLx and SHR Female Brain Small RNA]]
 
 
 Rat Liver
