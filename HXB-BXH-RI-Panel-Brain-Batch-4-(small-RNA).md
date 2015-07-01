@@ -1,4 +1,4 @@
-# RI Panel - Batch 3 (Brain) Small RNA RNA-Seq
+# RI Panel - Batch 4 (Brain) Small RNA RNA-Seq
 Laura Saba  
 July 1, 2015  
 
