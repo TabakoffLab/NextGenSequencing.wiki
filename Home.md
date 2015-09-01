@@ -30,6 +30,10 @@ Rat Brain
   4. Small RNA - Females
     * [[BNLx and SHR Female Brain Small RNA]]
 
+### Rn6 - Brain
+  1. BNLx and SHR - From Printz
+    1. [[Rn6 BNLx and SHR Brain Total RNA]] - Males
+
 
 Rat Liver
 ----------
@@ -43,6 +47,8 @@ Rat Liver
     * [[HXB BXH RI Panel Liver Batch 1 (small RNA)]]
     * [[HXB BXH RI Panel Liver Batch 2 (small RNA)]]
 
+### Rn6 - Liver
+  1. [[Rn6 BNLx and SHR Liver Total RNA From UCD]] - Males
 
 Rat Heart (Left Ventricle)
 -------------------------
@@ -50,9 +56,11 @@ Rat Heart (Left Ventricle)
   1. [[BNLx and SHR Heart total RNA]] - Males
   2. [[BNLx and SHR Heart Small RNA]] - Males
 
+### Rn6 - Heart
+  1. [[Rn6 BNLx and SHR Heart total RNA]] - Males
+
 Mouse Brain
 -----------
 1. ILS and ISS - bred at UCD
   1. [[ILS and ISS Brain Total RNA]]
   2. Small RNA
-
