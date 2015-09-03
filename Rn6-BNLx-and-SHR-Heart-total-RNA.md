@@ -77,3 +77,6 @@ Average Number of Paired End Reads Per Sample After Trimming:  95,134,734
 -----------------------
 
 Currently - converting unmapped.bam to FastQ and counting
+
+
+removed ENSRNOT00000084732 from gtf file caused issues with indexing its a protein coding gene at the end of chrY.
