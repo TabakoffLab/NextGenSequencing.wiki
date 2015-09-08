@@ -49,9 +49,6 @@ Average Number of Paired End Reads Per Sample: 98,709,147
 qsub -q compute /home/mahaffey/trim.sh
 ```
 
-4. Characterize Trimmed Reads - DONE
----------------
-
 Trimmed Reads/Read Fragments
 ---------------------------
 
@@ -73,10 +70,44 @@ Total Number of Read Fragments After Trimming:  1,522,155,748
 Average Number of Paired End Reads Per Sample After Trimming:  95,134,734
 
 
-5. Align to ribosomal RNA -DONE
------------------------
+4. Align to rRNA - Done
+---------------
+/storage/mahaffey/BNLx.SHR.Heart.totalRNA/alignBatch.sh  
+calls:  
+/home/mahaffey/alignrRNA.sh  
+for each sample.  
 
-Currently - converting unmapped.bam to FastQ and counting
+Proportion of Reads Aligned to rRNA
+-----------------------------------
+
+| Sample | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
+|:------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
+| BNLx1 |  99,471,073  |  1,900,074  | 1.91 |  97,570,999 |
+| BNLx2 |  102,155,199  |  4,597,564  | 4.50 |  97,557,635 |
+| BNLx3 |  96,263,264  |  1,954,295  | 2.03 |  94,308,969 |
+| BNLx4 |  95,300,364  |  3,555,619  | 3.73 |  91,744,745 |
+| SHR1 |  90,207,384  |  6,933,414  | 7.69 |  83,273,970 |
+| SHR2 |  87,660,496  |  2,689,572  | 3.07 |  84,970,924 |
+| SHR3 |  90,342,442  |  16,460,973  | 18.22 |  73,881,469 |
+| SHR4 |  99,677,652  |  6,058,115  | 6.08 |  93,619,537 |
 
 
-removed ENSRNOT00000084732 from gtf file caused issues with indexing its a protein coding gene at the end of chrY.
+7. Align to strain-specific genome - DONE
+---------------
+
+### Statistics on Alignment to Genome
+|                           Label                           | BNLx (num) | BNLx (pct) | SHR (num) | SHR (pct) |
+|:---------------------------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| number of paired-end reads |  381,182,348  | 100.00 |  335,745,900  | 100.00 |
+| number of left reads mapped to genome |  371,135,575  | 97.36 |  324,077,274  | 96.52 |
+| number of right reads mapped to genome |  371,135,575  | 97.36 |  324,077,274  | 96.52 |
+| number of mapped left reads with multiple alignments |  28,733,926  | 7.54 |  25,235,523  | 7.52 |
+| number of mapped right reads with multiple alignments |  28,733,926  | 7.54 |  25,235,523  | 7.52 |
+| number of mapped left reads with more than 20 alignments |  6,686,648  | 1.75 |  6,122,703  | 1.82 |
+| number of mapped right reads with more than 20 alignments |  6,686,648  | 1.75 |  6,122,703  | 1.82 |
+| number of mapped read pairs |  371,135,575  | 97.36 |  324,077,274  | 96.52 |
+| number of mapped read pairs with multiple alignments |  28,733,926  | 7.54 |  25,235,523  | 7.52 |
+| number of mapped read pairs with discordant alignments |  371,028,477  | 97.34 |  323,967,773  | 96.49 |
+
+8. RSEM - DONE
+---------------
