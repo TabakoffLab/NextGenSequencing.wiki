@@ -37,7 +37,7 @@ Raw Reads/Read Fragments- copied from rn5
 |  SHR2  | 99,380,646 | 198,761,292 | 97.7 | 96.4 |  188,717,654.00  | 94.9 |
 |  SHR3  | 151,429,599 | 302,859,198 | 97.5 | 95.9 |  299,216,224.00  | 98.8 |
 
-3. Align to rRNA - DONE
+3. Align to rRNA - Rerunning SHR3 seems the output was truncated causing the high % of reads as mapping to rRNA.
 ---------------
 /storage/mahaffey/BNLx.SHR.Brain.totalRNA/alignBatch.sh
 calls:
@@ -57,7 +57,7 @@ Proportion of Reads Aligned to rRNA
 | SHR3 | 149,608,112.00  | 98,658,762.00 | 65.94 | 50,949,350.00 | 
 
 
-7. Align to strain-specific genome - DONE
+7. Align to strain-specific genome - Must rerun SHR with corrected SHR3
 ---------------
 
 ### Statistics on Alignment to Genome
@@ -74,5 +74,5 @@ Proportion of Reads Aligned to rRNA
 | number of mapped read pairs with multiple alignments   |  |  |  | | | |  | | |  |  |  |  |  |  |
 |number of mapped read pairs with discordant alignments  |  |  |  | | | |  | | |  |  |  |  |  |  |
 
-8. RSEM
+8. RSEM - Must rerun with corrected SHR3
 ---------------
