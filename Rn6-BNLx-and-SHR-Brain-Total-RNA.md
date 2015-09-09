@@ -49,30 +49,30 @@ Proportion of Reads Aligned to rRNA
 
 | Sample | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-| BNLx1 | 87,729,186.00  | 1,774,056.00 | 2.02 | 85,955,130.00 |
-| BNLx2 | 94,714,426.00  | 1,387,718.00 | 1.47 | 93,326,708.00 |
-| BNLx3 | 101,790,380.00  | 1,363,903.00 | 1.34 | 100,426,477.00 | 
-| SHR1 | 95,296,003.00  | 1,125,652.00 | 1.18 | 94,170,351.00 |
-| SHR2 | 94,358,827.00  | 1,158,610.00 | 1.23 | 93,200,217.00 |
-| SHR3 | 149,608,112.00  | 98,658,762.00 | 65.94 | 50,949,350.00 | 
+| BNLx1 |  87,729,186.00  |  1,774,056.00  | 2.02 |  85,955,130 |
+| BNLx2 |  94,714,426.00  |  1,387,718.00  | 1.47 |  93,326,708 |
+| BNLx3 |  101,790,380.00  |  1,363,903.00  | 1.34 |  100,426,477 |
+| SHR1 |  95,296,003.00  |  1,125,652.00  | 1.18 |  94,170,351 |
+| SHR2 |  94,358,827.00  |  1,158,610.00  | 1.23 |  93,200,217 |
+| SHR3 |  149,608,112.00  |  2,897,554.00  | 1.94 |  146,710,558 |
 
 
 7. Align to strain-specific genome - Must rerun SHR with corrected SHR3
 ---------------
 
 ### Statistics on Alignment to Genome
-|                           Label                           | BNLx1 (num) | BNLx1 (pct) | BNLx2 (num) | BNLx2 (pct) | BNLx3 (num) | BNLx3 (pct) | BNLx4 (num) | BNLx4 (pct) | SHR1 (num) | SHR1 (pct) | SHR2 (num) | SHR2 (pct) | SHR3 (num) | SHR3 (pct) | SHR4 (num) | SHR4 (pct) |
-|:---------------------------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
-| number of paired-end reads |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of left reads mapped to genome |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of right reads mapped to genome |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of mapped left reads with multiple alignments |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of mapped right reads with multiple alignments |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of mapped left reads with more than 20 alignments |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of mapped right reads with more than 20 alignments |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of mapped read pairs |  |  |  | | | |  | | |  |  |  |  |  |  |
-| number of mapped read pairs with multiple alignments   |  |  |  | | | |  | | |  |  |  |  |  |  |
-|number of mapped read pairs with discordant alignments  |  |  |  | | | |  | | |  |  |  |  |  |  |
+|                           Label                           | BNLx (num) | BNLx (pct) | SHR (num) | SHR (pct) |
+|:---------------------------------------------------------:|:----------:|:----------:|:---------:|:---------:|
+| number of paired-end reads |  |  |  | |
+| number of left reads mapped to genome |  |  |  | |
+| number of right reads mapped to genome |  |  |  | |
+| number of mapped left reads with multiple alignments |  |  |  | |
+| number of mapped right reads with multiple alignments |  |  |  | |
+| number of mapped left reads with more than 20 alignments |  |  |  | |
+| number of mapped right reads with more than 20 alignments |  |  |  | |
+| number of mapped read pairs |  |  |  | |
+| number of mapped read pairs with multiple alignments   |  |  |  | |
+|number of mapped read pairs with discordant alignments  |  |  |  | |
 
 8. RSEM - Must rerun with corrected SHR3
 ---------------
