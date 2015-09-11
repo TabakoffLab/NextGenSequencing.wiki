@@ -36,22 +36,17 @@ Raw Reads/Read Fragments From UCD Genomic Core
 4. Characterizing Trimmed Reads - DONE
 ----------------------------------
 
-Effect of Trimming Adapters and Poor Quality Base Calls
----------------------------
-
 Trimmed Reads/Read Fragments
 ---------------------------
 
 | sample | Number of Paired-End Reads | Number of Read Fragments | Average Read Fragment Length After Trimming (first read fragment) | Average Read Fragment Length After Trimming (second read fragment) | Number of Read Fragments After Trimming | Percent of Read Fragments That Remained After Trimming |
 |:------:|:--------------------------:|:------------------------:|:-----------------------------------------------------------------:|:------------------------------------------------------------------:|:---------------------------------------:|:------------------------------------------------------:|
-| BNLx1  |  |  |  |  |  |  |
-| BNLx2  |  |  |  |  |  |  |
-| BNLx3  |  |  |  |  |  |  |
-| BNLx4  |  |  |  |  |  |  |
-|  SHR1  |  |  |  |  |  |  |
-|  SHR2  |  |  |  |  |  |  |
-|  SHR3  |  |  |  |  |  |  |
-|  SHR4  |  |  |  |  |  |  |
+| BNLx1 |  119,624,256  |  239,248,512  | 93.9 | 91.4 |  234,328,934  | 97.9 |
+| BNLx2 |  104,944,610  |  209,889,220  | 96.3 | 95.6 |  207,428,126  | 98.8 |
+| BNLx3 |  86,664,959  |  173,329,918  | 98.9 | 88.5 |  172,398,814  | 99.5 |
+| SHR1 |  109,987,327  |  219,974,654  | 97.6 | 96.7 |  217,662,750  | 98.9 |
+| SHR2 |  96,770,957  |  193,541,914  | 96.3 | 95.3 |  190,585,118  | 98.5 |
+| SHR3 |  107,292,873  |  214,585,746  | 99.1 | 88.2 |  213,344,602  | 99.4 |
 
 Total Number of Paired End Reads After Trimming: 
 
@@ -62,7 +57,7 @@ Average Number of Paired End Reads Per Sample After Trimming:
 
 4. Align to rRNA - Done
 ---------------
-/storage/mahaffey/BNLx.SHR.Heart.totalRNA/alignBatch.sh  
+/storage/mahaffey/BNLx.SHR.Liver.totalRNA/alignBatch.sh  
 calls:  
 /home/mahaffey/alignrRNA.sh  
 for each sample.  
@@ -72,11 +67,9 @@ Proportion of Reads Aligned to rRNA
 
 | Sample | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-| BNLx1 |  |    |  |  |
-| BNLx2 |  |    |  |  |
-| BNLx3 |  |    |  |  |
-| BNLx4 |  |    |  |  |
-| SHR1 |  |    |  |  |
-| SHR2 |  |    |  |  |
-| SHR3 |  |    |  |  |
-| SHR4 |  |    |  |  |
+| BNLx1 |  117,164,467.00  |  27,419,057  | 23.4 |  89,745,410 |
+| BNLx2 |  103,714,063.00  |  21,989,105  | 21.2 |  81,724,958 |
+| BNLx3 |  86,199,407.00  |  5,569,254  | 6.5 |  80,630,153 |
+| SHR1 |  108,831,375.00  |  6,478,594  | 6.0 |  102,352,781 |
+| SHR2 |  95,292,559.00  |  6,599,102  | 6.9 |  88,693,457 |
+| SHR3 |  106,672,301.00  |  11,500,107  | 10.8 |  95,172,194 |
