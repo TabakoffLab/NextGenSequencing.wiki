@@ -33,7 +33,13 @@ Rat Brain
 ### Rn6 - Brain
   1. BNLx and SHR - From Printz
     1. [[Rn6 BNLx and SHR Brain Total RNA]] - Males
-
+    2. [[Rn6 BNLx and SHR Brain PolyA RNA]] - Males
+  2. HXB/BXH Recombinant Inbred Panel - From Pravenec
+    1. Total RNA - Males
+      * [[Rn6 HXB BXH RI Panel Brain Batch 1 (Total RNA)]]
+      * [[Rn6 HXB BXH RI Panel Brain Batch 2 (Total RNA)]]
+      * [[Rn6 HXB BXH RI Panel Brain Batch 3 (Total RNA)]]
+      * [[Rn6 HXB BXH RI Panel Brain Batch 4 (Total RNA)]]  
 
 Rat Liver
 ----------
