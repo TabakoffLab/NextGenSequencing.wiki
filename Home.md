@@ -40,6 +40,8 @@ Rat Brain
       * [[Rn6 HXB BXH RI Panel Brain Batch 2 (Total RNA)]]
       * [[Rn6 HXB BXH RI Panel Brain Batch 3 (Total RNA)]]
       * [[Rn6 HXB BXH RI Panel Brain Batch 4 (Total RNA)]]  
+    2. Total RNA - Females
+      * [[Rn6 BNLx and SHR Female Brain Total RNA]]
 
 Rat Liver
 ----------
