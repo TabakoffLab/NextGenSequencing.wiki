@@ -98,14 +98,14 @@ Trimmed Reads/Read Fragments
 | SHR1_2 | L2 |  85,492,487  |  170,984,974  | 97.9 | 96.8 |  168,745,762  | 98.7 |
 
 
-Total Number of Paired End Reads After Trimming:  
-Total Number of Read Fragments After Trimming:  
-Average Number of Paired End Reads Per Sample After Trimming:  
+Total Number of Paired End Reads After Trimming: 2,346,482,658   
+Total Number of Read Fragments After Trimming:  4,692,965,316   
+Average Number of Paired End Reads Per Sample After Trimming:  73,327,583   
 
-5. Align to ribosomal RNA - DONE
+5. Align to ribosomal RNA - Last samples are running
 ---------------------------
 ```
-/storage/saba/Rat.RI.Brain.totalRNA.batch1/alignBatch.sh
+alignBatch.sh
 ```
 
 Proportion of Reads Aligned to rRNA
@@ -116,20 +116,5 @@ This batch was only subjected to 1 wash with riboZero.  The next batch received 
 
 | Sample  | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-|  SHR_1  | | | | |
-|  SHR_2  | | | | |
-| BXH12_1 | | | | |
-| BXH12_2 | | | | |
-| HXB13_1 | | | | |
-| HXB13_2 | | | | |
-| HXB17_1 | | | | |
-| HXB17_2 | | | | |
-| HXB2_1  | | | | |
-| HXB2_2  | | | | |
-| HXB25_1 | | | | |
-| HXB25_2 | | | | |
-| HXB27_1 | | | | |
-| HXB27_2 | | | | |
-| HXB7_1  | | | | |
-| HXB7_2  | | | | |
+
 
