@@ -56,7 +56,16 @@ Rat Liver
     * [[HXB BXH RI Panel Liver Batch 2 (small RNA)]]
 
 ### Rn6 - Liver
-  1. [[Rn6 BNLx and SHR Liver Total RNA From UCD]] - Males
+  1. BNLx and SHR Liver - From Printz
+    1. [[Rn6 BNLx and SHR Liver Total RNA From UCD]] - Males
+    2. [[Rn6 BNLx and SHR Liver Small RNA]] - Males
+  2. HXB/BXH Recombinant Inbred Panel - From Pravenec
+    1. Total RNA - Males
+      1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (total RNA)]]
+      2. [[Rn6 HXB BXH RI Panel Liver Batch 2 (total RNA)]]
+    2. Small RNA - Males
+      1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (small RNA)]]
+      2. [[Rn6 HXB BXH RI Panel Liver Batch 2 (small RNA)]]
 
 Rat Heart (Left Ventricle)
 -------------------------
