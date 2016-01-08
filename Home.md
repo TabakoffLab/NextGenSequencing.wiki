@@ -34,6 +34,7 @@ Rat Brain
   1. BNLx and SHR - From Printz
     1. [[Rn6 BNLx and SHR Brain Total RNA]] - Males
     2. [[Rn6 BNLx and SHR Brain PolyA RNA]] - Males
+    3. [[Rn6 BNLx and SHR Brain Small RNA]] - Males
   2. HXB/BXH Recombinant Inbred Panel - From Pravenec
     1. Total RNA - Males
       * [[Rn6 HXB BXH RI Panel Brain Batch 1 (Total RNA)]]
@@ -42,6 +43,11 @@ Rat Brain
       * [[Rn6 HXB BXH RI Panel Brain Batch 4 (Total RNA)]]  
     2. Total RNA - Females
       * [[Rn6 BNLx and SHR Female Brain Total RNA]]
+    3. Small RNA - Males
+      * [[Rn6 HXB BXH RI Panel Brain Batch 1 (small RNA)]]
+      * [[Rn6 HXB BXH RI Panel Brain Batch 2 (small RNA)]]
+      * [[Rn6 HXB BXH RI Panel Brain Batch 3 (small RNA)]]
+      * [[Rn6 HXB BXH RI Panel Brain Batch 4 (small RNA)]]
 
 Rat Liver
 ----------
@@ -63,6 +69,7 @@ Rat Liver
     1. Total RNA - Males
       1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (total RNA)]]
       2. [[Rn6 HXB BXH RI Panel Liver Batch 2 (total RNA)]]
+      3. [[Rn6 HXB BXH RI Panel Liver Batch 3 (total RNA)]]
     2. Small RNA - Males
       1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (small RNA)]]
       2. [[Rn6 HXB BXH RI Panel Liver Batch 2 (small RNA)]]
@@ -74,7 +81,9 @@ Rat Heart (Left Ventricle)
   2. [[BNLx and SHR Heart Small RNA]] - Males
 
 ### Rn6 - Heart
+1. HXB/BXH Recombinant Inbred Panel - From Pravenec
   1. [[Rn6 BNLx and SHR Heart total RNA]] - Males
+  2. [[Rn6 BNLx and SHR Heart Small RNA]] - Males
 
 Mouse Brain
 -----------
