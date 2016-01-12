@@ -97,7 +97,7 @@ Total Number of Paired End Reads After Trimming:  1,912,717,873
 Total Number of Read Fragments After Trimming:  3,825,435,746  
 Average Number of Paired End Reads Per Sample After Trimming:  79,696,578     
 
-4. Align to ribosomal RNA - Queued on Eureka
+4. Align to ribosomal RNA - DONE
 ---------------------------
 ```
 /storage/saba/Rat.RI.Liver.totalRNA.batch3/alignBatch.sh
@@ -106,9 +106,32 @@ Average Number of Paired End Reads Per Sample After Trimming:  79,696,578
 Proportion of Reads Aligned to rRNA
 -----------------------------------
 
-| Sample  | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
-|:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-
+| Sample  | Lane | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
+|:-------:|:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
+| BNLx_1 | L003 |  90,074,574  |  3,639,186  | 4.0 |  86,435,388 |
+| BNLx_2 | L005 |  58,598,172  |  1,214,274  | 2.1 |  57,383,898 |
+| BXH10_1 | L001 |  85,143,297  |  3,144,699  | 3.7 |  81,998,598 |
+| BXH10_2 | L004 |  70,140,982  |  2,103,266  | 3.0 |  68,037,716 |
+| BXH11_1 | L002 |  83,482,541  |  2,062,607  | 2.5 |  81,419,934 |
+| BXH11_2 | L004 |  96,387,388  |  2,085,195  | 2.2 |  94,302,193 |
+| BXH13_1 | L005 |  76,398,952  |  2,157,077  | 2.8 |  74,241,875 |
+| BXH3_1 | L001 |  88,220,526  |  6,066,516  | 6.9 |  82,154,010 |
+| BXH3_2 | L003 |  82,205,766  |  1,604,637  | 2.0 |  80,601,129 |
+| BXH5_1 | L001 |  79,290,372  |  1,960,011  | 2.5 |  77,330,361 |
+| BXH6_1 | L002 |  86,490,639  |  5,871,455  | 6.8 |  80,619,184 |
+| BXH6_2 | L004 |  84,720,856  |  1,822,187  | 2.2 |  82,898,669 |
+| BXH8_1 | L002 |  72,054,807  |  2,632,138  | 3.7 |  69,422,669 |
+| BXH8_2 | L008 |  72,444,118  |  1,988,938  | 2.7 |  70,455,180 |
+| BXH9_1 | L003 |  102,221,494  |  3,695,025  | 3.6 |  98,526,469 |
+| BXH9_2 | L005 |  71,367,904  |  2,731,574  | 3.8 |  68,636,330 |
+| HXB10_1 | L006 |  89,027,890  |  4,133,137  | 4.6 |  84,894,753 |
+| HXB18_1 | L007 |  88,827,405  |  8,661,778  | 9.8 |  80,165,627 |
+| HXB22_1 | L007 |  81,416,829  |  6,523,741  | 8.0 |  74,893,088 |
+| HXB23_1 | L007 |  66,497,693  |  2,850,199  | 4.3 |  63,647,494 |
+| HXB31_1 | L008 |  73,100,949  |  7,028,321  | 9.6 |  66,072,628 |
+| HXB3_1 | L006 |  81,299,891  |  5,764,258  | 7.1 |  75,535,633 |
+| SHR_1 | L008 |  70,000,608  |  1,596,669  | 2.3 |  68,403,939 |
+| SHR_2 | L006 |  63,304,220  |  1,544,897  | 2.4 |  61,759,323 |
 
 5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - Not Run
 ---------------------------
