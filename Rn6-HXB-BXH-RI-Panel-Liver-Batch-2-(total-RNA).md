@@ -87,6 +87,7 @@ Average Number of Paired End Reads Per Sample After Trimming:   46,071,550
 ```
 /storage/saba/Rat.RI.Liver.totalRNA.batch2/alignBatch.sh
 ```
+**Note: HXB4 alignment to rRNA was handled slightly differently.**  It required adding the --no-novel-juncs argument.  Tophat crashes when no junctions are found and this sample had no junctions found.  All other totalRNA samples to date have not had this issue.
 
 Proportion of Reads Aligned to rRNA
 -----------------------------------
@@ -106,7 +107,7 @@ Proportion of Reads Aligned to rRNA
 | HXB29 |  44,415,617  |  1,408,257  | 3.2 |  43,007,360 |
 | HXB31 |  47,786,908  |  1,145,100  | 2.4 |  46,641,808 |
 | HXB3 |  40,398,533  |  1,153,536  | 2.9 |  39,244,997 |
-| HXB4 |  43,612,129  |   1,230,908   | 2.8 |   42,381,221    |
+| HXB4* **See note above** |  43,612,129  |   1,230,908   | 2.8 |   42,381,221    |
 | HXB5 |  49,214,553  |  1,365,210  | 2.8 |  47,849,343 |
 | SHR |  46,839,830  |  10,600,882  | 22.6 |  36,238,948 |
 
