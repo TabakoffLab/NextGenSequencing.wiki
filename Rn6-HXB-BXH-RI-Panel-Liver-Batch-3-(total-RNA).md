@@ -133,8 +133,19 @@ Proportion of Reads Aligned to rRNA
 | SHR_1 | L008 |  70,000,608  |  1,596,669  | 2.3 |  68,403,939 |
 | SHR_2 | L006 |  63,304,220  |  1,544,897  | 2.4 |  61,759,323 |
 
-5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - Not Run
+5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - DONE
 ---------------------------
 ```
-
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem1.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem2.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem3.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem4.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem5.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem6.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem7.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem8.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem9.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem10.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem11.pbs
+/storage/saba/Rat.RI.Liver.totalRNA.batch3/RSEM/rsem12.pbs
 ```
