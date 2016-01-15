@@ -8,11 +8,22 @@ Counted by the trimming script for smallRNA.
 Raw Reads/Read Fragments
 ---------------------------
 
-| sample  | Number of Read Fragments |
-|:-------:|:------------------------:|
+| sample  | Lane | Number of Read Fragments |
+|:-------:|:-------:|:------------------------:|
+| BNLx1 | L002 |  21,284,336 |
+| BNLx1 | L003 |  20,988,740 |
+| BNLx2 | L002 |  34,613,866 |
+| BNLx2 | L003 |  34,059,326 |
+| BNLx3 | L002 |  36,700,907 |
+| BNLx3 | L003 |  36,182,800 |
+| SHR5 | L002 |  37,975,289 |
+| SHR5 | L003 |  37,389,130 |
+| SHR1 | L002 |  41,537,074 |
+| SHR1 | L003 |  40,909,798 |
 
-Total Number of Read Fragments:   
-Average Number of Paired End Reads Per Sample: 
+
+Total Number of Read Fragments:  341,641,266  
+Average Number of Paired End Reads Per Sample:  34,164,127  
 
 
 2. Trimming - DONE
