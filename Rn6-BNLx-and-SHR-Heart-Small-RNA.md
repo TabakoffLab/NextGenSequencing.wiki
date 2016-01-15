@@ -10,7 +10,14 @@ Raw Reads/Read Fragments
 
 | sample  | Number of Read Fragments |
 |:-------:|:------------------------:|
-
+| BNLx1 |  34,453,707 |
+| BNLx2 |  39,522,215 |
+| BNLx3 |  42,963,408 |
+| BNLx4 |  31,742,668 |
+| SHR1 |  36,157,840 |
+| SHR2 |  31,249,257 |
+| SHR3 |  36,320,213 |
+| SHR4 |  47,431,045 |
 
 
 Total Number of Read Fragments:   
@@ -28,6 +35,9 @@ Trimmed Reads/Read Fragments
 
 | sample  | Number of Read Fragments | Average Read Fragment Length After Trimming| Number of Read Fragments After Trimming | Percent of Read Fragments That Remained After Trimming |
 |:-------:|:------------------------:|:------------------------------------------:|:----------------------------------------------:|:---------------------------------------:|
+
+
+
 
 3. Align rRNA - DONE
 --------------------
