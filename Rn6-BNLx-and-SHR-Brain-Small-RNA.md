@@ -21,10 +21,10 @@ Total Number of Read Fragments: 96,330,384
 Average Number of Paired End Reads Per Sample: 16,055,064
 
 
-2. Trimming - DONE
+2. Trimming - DONE again 18bp cutoff
 --------------------
 ```
-/storage/mahaffey/BNLx.SHR.Brain.smallRNA/trimCutAdapt.pbs
+/storage/mahaffey/BNLx.SHR.Brain.smallRNA/trimCutAdapt18.pbs
 ```
 
 Trimmed Reads/Read Fragments
@@ -59,8 +59,27 @@ Average Reads per sample:  14,585,426
 4. Align Genome - DONE
 --------------------
 
+Genome Alignment Summary
+
+| Parameter | BNLx reads | BNLx % | SHR reads | SHR % |
+|:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
+| Input |  54,066,205  | 100.0 |  33,446,351  | 100.0 |
+| Mapped |  49,177,173  | 91.0 |  30,636,236  | 91.6 |
+| Multiple Alignments |  21,134,266  | 39.1 |  13,929,824  | 41.6 |
+| >20 Alignments |  -    | 0.0 |  -    | 0.0 |
+
 5. MirDeep - DONE
 --------------------
 
 6. Align to Novel/Known unified list of miRNA Precursors - DONE
 --------------------
+
+miRNA (Precursor) Alignment Summary
+
+|  | BNLx reads | BNLx % of input | BNLX % of mapped | SHR reads | SHR % of input | SHR % of mapped |
+|:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
+| Input |  54,066,205  | 100.0 |  |  33,446,351  | 100.0 | 
+| Mapped |  27,031,645  | 50.0 | 100.0 |  15,360,307  | 45.9 | 100.0 |
+| Multiple Alignments |  12,736,642  | 23.6 | 47.1 |  7,133,308  | 21.3 | 46.4 |
+| >20 Alignments |  -    | 0.0 | 0.0 |  -    | 0.0 | 0.0 |
+
