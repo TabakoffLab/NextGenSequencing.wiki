@@ -35,10 +35,17 @@ Trimmed Reads/Read Fragments
 
 | sample  | Number of Read Fragments | Average Read Fragment Length After Trimming| Number of Read Fragments After Trimming | Percent of Read Fragments That Remained After Trimming |
 |:-------:|:------------------------:|:------------------------------------------:|:----------------------------------------------:|:---------------------------------------:|
+| BNLx1 |  34,453,707  | 33.10 |  32,309,129  |  93.8 |
+| BNLx2 |  39,522,215  | 35.24 |  35,764,375  |  90.5 |
+| BNLx3 |  42,963,408  | 37.35 |  38,786,805  |  90.3 |
+| BNLx4 |  31,742,668  | 36.56 |  25,097,684  |  79.1 |
+| SHR1 |  36,157,840  | 35.29 |  34,214,158  |  94.6 |
+| SHR2 |  31,249,257  | 36.01 |  29,118,578  |  93.2 |
+| SHR3 |  36,320,213  | 32.96 |  28,716,475  |  79.1 |
+| SHR4 |  47,431,045  | 34.52 |  28,923,971  |  61.0 |
 
-
-Total Number of Read Fragments After Trimming:       
-Average Number of Paired End Reads Per Sample After Trimming:    
+Total Number of Read Fragments After Trimming:  252,931,175     
+Average Number of Reads Per Sample After Trimming: 31,616,397   
 
 3. Align rRNA - DONE
 --------------------
@@ -51,14 +58,17 @@ rRNA Aligned Reads/Read Fragments
 
 | Sample  | Number of fragments After Trimming | Number of read fragments aligned to rRNA | Percent of read fragments aligned to rRNA | Number of read fragments NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-| BNLx1 |  31,887,443  |  864,262  | 2.71 |  31,023,181 |
-| BNLx2 |  35,360,348  |  695,745  | 1.97 |  34,664,603 |
-| BNLx3 |  38,417,590  |  1,077,017  | 2.80 |  37,340,573 |
-| BNLx4 |  24,845,651  |  596,778  | 2.40 |  24,248,873 |
-| SHR1 |  33,864,695  |  729,901  | 2.16 |  33,134,794 |
-| SHR2 |  28,831,677  |  715,029  | 2.48 |  28,116,648 |
-| SHR3 |  28,339,451  |  785,661  | 2.77 |  27,553,790 |
-| SHR4 |  28,473,921  |  505,390  | 1.77 |  27,968,531 |
+| BNLx1 |  32,309,129  |  920,038  | 2.85 |  31,389,091 |
+| BNLx2 |  35,764,375  |  733,504  | 2.05 |  35,030,871 |
+| BNLx3 |  38,786,805  |  1,128,475  | 2.91 |  37,658,330 |
+| BNLx4 |  25,097,684  |  623,876  | 2.49 |  24,473,808 |
+| SHR1 |  34,214,158  |  755,823  | 2.21 |  33,458,335 |
+| SHR2 |  29,118,578  |  743,546  | 2.55 |  28,375,032 |
+| SHR3 |  28,716,475  |  827,571  | 2.88 |  27,888,904 |
+| SHR4 |  28,923,971  |  536,445  | 1.85 |  28,387,526 |
+
+Total Number of Read Fragments After removing rRNA:  246,661,897     
+Average Number of Reads Per Sample After removing rRNA: 30,832,737  
 
 
 4. Align Genome - DONE
