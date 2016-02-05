@@ -74,10 +74,19 @@ Average Number of Reads Per Sample After removing rRNA: 30,832,737
 4. Align Genome - DONE
 --------------------
 
+Genome Alignment Summary
+
+| Parameter | BNLx reads | BNLx % | SHR reads | SHR % |
+|:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
+
+
 5. MirDeep - DONE
 --------------------
 
 6. Align to Novel/Known unified list of miRNA Precursors - DONE
 --------------------
 
+miRNA (Precursor) Alignment Summary
 
+|  | BNLx reads | BNLx % of input | BNLX % of mapped | SHR reads | SHR % of input | SHR % of mapped |
+|:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
