@@ -90,3 +90,19 @@ miRNA (Precursor) Alignment Summary
 
 |  | BNLx reads | BNLx % of input | BNLX % of mapped | SHR reads | SHR % of input | SHR % of mapped |
 |:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
+
+
+7. Align to Novel/Known unified list of snoRNAs - DONE
+--------------------
+
+snoRNA Alignment Summary
+
+|  | BNLx reads | BNLx % of input | BNLX % of mapped | SHR reads | SHR % of input | SHR % of mapped |
+|:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
+| Input |  | | | | | |
+| Mapped |   | | | | | |
+| Multiple Alignments |    | | | | | |
+| >20 Alignments |    | | | | | |
+
+8. Align to Known misc small RNAs - waiting on strain specific fasta
+------------------------
