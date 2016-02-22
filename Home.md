@@ -1,7 +1,8 @@
 This Wiki contains information/code for high throughput sequencing experiments in the laboratories of Dr. Boris Tabakoff and Dr. Paula Hoffman.
 
 [[By Sample Summary of RNASeq Data]]  
-[[Summary of Current Status of Long RNA]]
+[[Summary of Current Status of Long RNA]]  
+[[Rn6 General Small RNA feature generation]]  
 
 Rat Brain
 ---------
@@ -34,7 +35,7 @@ Rat Brain
   1. BNLx and SHR - From Printz
     1. [[Rn6 BNLx and SHR Brain Total RNA]] - Males
     2. [[Rn6 BNLx and SHR Brain PolyA RNA]] - Males
-    3. [[Rn6 BNLx and SHR Brain Small RNA]] - Males
+    3. [[Rn6 BNLx and SHR Brain Small RNA]] - Males - [[Rn6 General Small RNA feature generation]]
   2. HXB/BXH Recombinant Inbred Panel - From Pravenec
     1. Total RNA - Males
       * [[Rn6 HXB BXH RI Panel Brain Batch 1 (Total RNA)]]
@@ -64,7 +65,7 @@ Rat Liver
 ### Rn6 - Liver
   1. BNLx and SHR Liver - From Printz
     1. [[Rn6 BNLx and SHR Liver Total RNA From UCD]] - Males
-    2. [[Rn6 BNLx and SHR Liver Small RNA]] - Males
+    2. [[Rn6 BNLx and SHR Liver Small RNA]] - Males - [[Rn6 General Small RNA feature generation]]
   2. HXB/BXH Recombinant Inbred Panel - From Pravenec
     1. Total RNA - Males
       1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (total RNA)]]
@@ -83,7 +84,7 @@ Rat Heart (Left Ventricle)
 ### Rn6 - Heart
 1. HXB/BXH Recombinant Inbred Panel - From Pravenec
   1. [[Rn6 BNLx and SHR Heart total RNA]] - Males
-  2. [[Rn6 BNLx and SHR Heart Small RNA]] - Males
+  2. [[Rn6 BNLx and SHR Heart Small RNA]] - Males - [[Rn6 General Small RNA feature generation]]
 
 Mouse Brain
 -----------
