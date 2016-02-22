@@ -1,8 +1,11 @@
 This Wiki contains information/code for high throughput sequencing experiments in the laboratories of Dr. Boris Tabakoff and Dr. Paula Hoffman.
 
+**[[Pipeline Documentation]]**
+
 [[By Sample Summary of RNASeq Data]]  
 [[Summary of Current Status of Long RNA]]  
 [[Rn6 General Small RNA feature generation]]  
+
 
 Rat Brain
 ---------
