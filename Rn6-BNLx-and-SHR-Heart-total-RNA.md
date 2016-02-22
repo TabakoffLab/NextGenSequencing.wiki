@@ -109,5 +109,5 @@ Proportion of Reads Aligned to rRNA
 | number of mapped read pairs with multiple alignments |  |  |  |  |
 | number of mapped read pairs with discordant alignments |  |  |  |  |
 
-8. RSEM - waiting to run
+8. RSEM - DONE
 ---------------
