@@ -92,6 +92,30 @@ Genome Alignment Summary
 5. MirDeep - DONE
 --------------------
 
-6. Align to Novel/Known unified list of miRNA Precursors - Re-Running first run failed for both BNLx and SHR
+6. Align to Novel/Known unified list of miRNA Precursors - DONE
 --------------------
 
+miRNA (Precursor) Alignment Summary
+
+|  | BNLx reads | BNLx % of input | BNLX % of mapped | SHR reads | SHR % of input | SHR % of mapped |
+|:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
+| Input |  | | | | | |
+| Mapped |   | | | | | |
+| Multiple Alignments |    | | | | | |
+| >20 Alignments |    | | | | | |
+
+
+7. Align to Novel/Known unified list of snoRNAs - DONE
+--------------------
+
+snoRNA Alignment Summary
+
+|  | BNLx reads | BNLx % of input | BNLX % of mapped | SHR reads | SHR % of input | SHR % of mapped |
+|:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
+| Input |  | | | | | |
+| Mapped |   | | | | | |
+| Multiple Alignments |    | | | | | |
+| >20 Alignments |    | | | | | |
+
+8. Align to Known misc small RNAs - waiting on strain specific fasta
+------------------------
