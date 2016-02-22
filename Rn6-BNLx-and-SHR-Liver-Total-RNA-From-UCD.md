@@ -73,3 +73,26 @@ Proportion of Reads Aligned to rRNA
 | SHR1 |  108,831,375.00  |  6,478,594  | 6.0 |  102,352,781 |
 | SHR2 |  95,292,559.00  |  6,599,102  | 6.9 |  88,693,457 |
 | SHR3 |  106,672,301.00  |  11,500,107  | 10.8 |  95,172,194 |
+
+
+
+5. Align to strain-specific genome - DONE
+---------------
+
+### Statistics on Alignment to Genome
+|                           Label                           | BNLx (num) | BNLx (pct) | SHR (num) | SHR (pct) |
+|:---------------------------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| number of paired-end reads |  252,100,521  |  |  286,218,432  |  |
+| number of left reads mapped to genome |  233,084,621  | 92.5 |  268,892,373  | 93.9 |
+| number of right reads mapped to genome |  232,893,409  | 92.4 |  266,198,716  | 93.0 |
+| number of mapped left reads with multiple alignments |  30,801,701  | 13.2 |  41,935,337  | 15.6 |
+| number of mapped right reads with multiple alignments |  31,023,265  | 13.3 |  41,686,539  | 15.7 |
+| number of mapped left reads with more than 20 alignments |  1,096,166  | 0.5 |  925,740  | 0.3 |
+| number of mapped right reads with more than 20 alignments |  1,109,675  | 0.5 |  930,100  | 0.3 |
+| number of mapped read pairs |  225,210,532  | 89.3 |  259,175,064  | 90.6 |
+| number of mapped read pairs with multiple alignments |  29,395,647  | 13.1 |  40,352,115  | 15.6 |
+| number of mapped read pairs with discordant alignments |  3,033,108  | 1.3 |  3,823,968  | 1.5 |
+| concordant pair alignment |  | 88.1 |  | 89.2 |
+
+6. RSEM - DONE
+---------------
