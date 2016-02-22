@@ -111,14 +111,31 @@ Proportion of Reads Aligned to rRNA
 **Average Percent of Paired End Reads Eliminated Due to Alignment to rRNA:** 6.05  
 
 
-7. Align to strain-specific genome - DONE
+6. Align to strain-specific genome - DONE
 ---------------
 ```
 qsub -q compute bnlx.pbs
 qsub -q compute shr.pbs
 ```
 
-8. RSEM - DONE
+### Statistics on Alignment to Genome
+|                           Label                           | BNLx (num) | BNLx (pct) | SHR (num) | SHR (pct) |
+|:---------------------------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| number of paired-end reads |  450,665,809  |  |  461,079,163  | |
+| number of left reads mapped to genome |  438,234,610  | 97.2 |  445,194,962  | 96.6 |
+| number of right reads mapped to genome |  439,128,406  | 97.4 |  446,337,404  | 96.8 |
+| number of mapped left reads with multiple alignments |  67,621,483  | 15.4 |  72,249,963  | 16.2 |
+| number of mapped right reads with multiple alignments |  67,929,654  | 15.5 |  72,761,054  | 16.3 |
+| number of mapped left reads with more than 20 alignments |  1,657,638  | 0.4 |  1,979,947  | 0.4 |
+| number of mapped right reads with more than 20 alignments |  1,659,170  | 0.4 |  1,984,280  | 0.4 |
+| number of mapped read pairs |  433,262,418  | 96.1 |  438,166,236  | 95.0 |
+| number of mapped read pairs with multiple alignments |  67,039,915  | 15.5 |  71,544,504  | 16.3 |
+| number of mapped read pairs with discordant alignments |  5,492,340  | 1.3 |  6,433,996  | 1.5 |
+| concordant pair alignment |  | 94.9 |  | 93.6 |
+
+
+7. RSEM - DONE
+-----------------
 ```
 qsub -q compute bnlx_rsem.pbs
 qsub -q compute shr_rsem.pbs
