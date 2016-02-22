@@ -52,3 +52,21 @@ which calls the following script for each sample.
 ```
 /home/mahaffey/alignRRNA_unstranded.sh
 ```
+
+### Statistics on Alignment to Genome
+|                           Label                           | BNLx (num) | BNLx (pct) | SHR (num) | SHR (pct) |
+|:---------------------------------------------------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| number of paired-end reads |  74,636,336  |  |  111,467,089  |  |
+| number of left reads mapped to genome |  70,697,792  | 94.7 |  105,807,064  | 94.9 |
+| number of right reads mapped to genome |  70,553,684  | 94.5 |  105,505,344  | 94.7 |
+| number of mapped left reads with multiple alignments |  5,620,593  | 8.0 |  7,589,125  | 7.2 |
+| number of mapped right reads with multiple alignments |  5,606,350  | 7.9 |  7,556,502  | 7.2 |
+| number of mapped left reads with more than 20 alignments |  88,843  | 0.1 |  138,570  | 0.1 |
+| number of mapped right reads with more than 20 alignments |  88,824  | 0.1 |  138,521  | 0.1 |
+| number of mapped read pairs |  68,320,939  | 91.5 |  102,127,151  | 91.6 |
+| number of mapped read pairs with multiple alignments |  5,407,048  | 7.9 |  7,286,123  | 7.1 |
+| number of mapped read pairs with discordant alignments |  1,244,308  | 1.8 |  1,780,237  | 1.7 |
+| concordant pair alignment |  | 89.9 |  | 90 |
+
+6. RSEM - DONE
+---------------
