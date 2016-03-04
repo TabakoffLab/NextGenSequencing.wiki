@@ -78,10 +78,11 @@ miRNA (Precursor) Alignment Summary
 
 |  | BNLx reads | BNLx % of input | BNLX % of mapped | SHR reads | SHR % of input | SHR % of mapped |
 |:-------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|:------------------------:|
-| Input |  54,066,205  | 100.0 |  |  33,446,351  | 100.0 | 
-| Mapped |  27,031,645  | 50.0 | 100.0 |  15,360,307  | 45.9 | 100.0 |
-| Multiple Alignments |  12,736,642  | 23.6 | 47.1 |  7,133,308  | 21.3 | 46.4 |
-| >20 Alignments |  -    | 0.0 | 0.0 |  -    | 0.0 | 0.0 |
+| Input |  |  |  |  33,446,351  |  | |
+| Unmapped |  |  |  |  14,480,732  | 43.3 |  |
+| Total Mapped |  |  |  |  18,965,619  | 56.7 | 100.0 |
+| Mapped Once |  |  |  |  9,704,233  | 29.0 | 51.2 |
+| Multiple Alignments |  |  |  |  9,261,386  | 27.7 | 48.8 |
 
 7. Align to Novel/Known unified list of snoRNAs - DONE
 --------------------
