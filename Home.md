@@ -52,6 +52,7 @@ Rat Brain
       * [[Rn6 HXB BXH RI Panel Brain Batch 2 (small RNA)]]
       * [[Rn6 HXB BXH RI Panel Brain Batch 3 (small RNA)]]
       * [[Rn6 HXB BXH RI Panel Brain Batch 4 (small RNA)]]
+      * [[Rn6 HXB BXH RI Panel Brain Batch 5 (small RNA)]]
 
 Rat Liver
 ----------
