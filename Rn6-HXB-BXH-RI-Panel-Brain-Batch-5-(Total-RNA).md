@@ -80,4 +80,6 @@ Proportion of Reads Aligned to rRNA
 
 
 
-5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) 
+5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome)  
+---------------------------
+
