@@ -53,6 +53,10 @@ Rat Liver
     2. Small RNA - Males
       1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (small RNA)]]
       2. [[Rn6 HXB BXH RI Panel Liver Batch 2 (small RNA)]]
+      3. [[Rn6 HXB BXH RI Panel Liver Batch 3 (small RNA)]]
+      4. [[Rn6 HXB BXH RI Panel Liver Batch 4 (small RNA)]]
+      5. [[Rn6 HXB BXH RI Panel Liver Batch 5 (small RNA)]]
+      6. [[Rn6 HXB BXH RI Panel Liver Batch 6 (small RNA)]]
 
 Rat Heart (Left Ventricle)
 -------------------------
