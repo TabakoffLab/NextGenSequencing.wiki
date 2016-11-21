@@ -44,4 +44,6 @@ Cleaned Reads/Read Fragments
 ---------------------------
 
 
-   
+| Sample  | Number of Reads After Trimming | Number of Reads Aligned to rRNA | Percent of Reads Aligned to rRNA | Number of Reads NOT Aligned to rRNA |
+|:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
+
