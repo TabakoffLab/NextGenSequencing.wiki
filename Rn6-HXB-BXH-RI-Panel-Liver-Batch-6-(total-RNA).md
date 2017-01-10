@@ -10,7 +10,7 @@ Rn6 RI Panel - Batch 6 (Liver) Total RNA RNA-Seq
   *  ??? have mix 1; ??? have mix 2
   
 
-1. Trim/Count raw and trimmed files - DONE
+1. Trim/Count raw and trimmed files - Not run still copying to cherry-creek
 ---------------
 ```
 /storage/udenver/mahaffey/Rat.RI.Liver.totalRNA.batch6/trim_hisat.pbs
@@ -28,7 +28,7 @@ Total Number of Read Fragments:
 Average Number of Paired End Reads Per Sample:   
 
 
-2. Characterize Trimmed Reads - DONE
+2. Characterize Trimmed Reads - not run
 ---------------
 
 Trimmed Reads/Read Fragments
@@ -43,7 +43,7 @@ Total Number of Paired End Reads After Trimming:
 Total Number of Read Fragments After Trimming:    
 Average Number of Paired End Reads Per Sample After Trimming:       
 
-3. Align to ribosomal RNA - Running
+3. Align to ribosomal RNA - not run
 ---------------------------
 ```
 /storage/udenver/mahaffey/Rat.RI.Liver.totalRNA.batch6/alignBatch.sh
