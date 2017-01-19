@@ -13,7 +13,8 @@ Raw Reads/Read Fragments
 
 | sample  | Number of Read Fragments |
 |:-------:|:------------------------:|
-
+| [BN-LX-3 R1] (NextGenSequencing/blob/master/Rat.RI.Liver.totalRNA.batch6/BN-LX-3-liver-total-RNA_S46_L008_R1_001_fastqc.html) | |
+| BN-LX-3 R2 | |
 
  
 Total Number of Read Fragments:       
