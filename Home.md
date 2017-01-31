@@ -27,7 +27,9 @@ Rat Brain
       * [[Rn6 HXB BXH RI Panel Brain Batch 4 (Total RNA)]]  
       * [[Rn6 HXB BXH RI Panel Brain Batch 5 (Total RNA)]]  
       * [[Rn6 HXB BXH RI Panel Brain Batch 6 (Total RNA)]]  
-      * [[Rn6 HXB BXH RI Panel Brain Batch 7 (Total RNA)]]  
+      * [[Rn6 HXB BXH RI Panel Brain Batch 7 (Total RNA)]] 
+      * [[Rn6 Inbred Panel Brain Batch 8 (Total RNA)]]
+      * [[Rn6 Inbred Panel Brain Batch 9 (Total RNA)]]
     2. Total RNA - Females
       * [[Rn6 BNLx and SHR Female Brain Total RNA]]
     3. Small RNA - Males
@@ -53,6 +55,7 @@ Rat Liver
       4. [[Rn6 HXB BXH RI Panel Liver Batch 4 (total RNA)]]
       5. [[Rn6 HXB BXH RI Panel Liver Batch 5 (total RNA)]]
       6. [[Rn6 HXB BXH RI Panel Liver Batch 6 (total RNA)]]
+      7. [[Rn6 HXB BXH RI Panel Liver Batch 7 (total RNA)]]
     2. Small RNA - Males
       1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (small RNA)]]
       2. [[Rn6 HXB BXH RI Panel Liver Batch 2 (small RNA)]]
