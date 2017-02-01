@@ -1,28 +1,49 @@
 Rn6 RI Panel - Batch 6 (Brain) Total RNA RNA-Seq
 ========================================================
 
-1. Determine number of reads sent for each sample -
+1. Determine number of reads sent for each sample - DONE
 -------------------------------------------------
+```
+trim_hisat.pbs
+```
 
 Raw Reads/Read Fragments
 ---------------------------
 
 | sample  | Number of Paired-End Reads | Number of Read Fragments |
 |:-------:|:--------------------------:|:------------------------:|
+| BN-LX_3 |  42,123,703  |  84,247,406 |
+| BXH12_3 |  70,477,034  |  140,954,068 |
+| BXH13_2 |  43,736,640  |  87,473,280 |
+| BXH13_3 |  32,407,012  |  64,814,024 |
+| HXB1-2 |  67,126,034  |  134,252,068 |
+| HXB17_3 |  54,632,334  |  109,264,668 |
+| HXB18_2 |  62,032,833  |  124,065,666 |
+| HXB18_3 |  46,374,773  |  92,749,546 |
+| HXB20_2 |  72,685,443  |  145,370,886 |
+| HXB20_3 |  72,697,599  |  145,395,198 |
+| HXB21_2 |  54,882,769  |  109,765,538 |
+| HXB21_3 |  76,802,801  |  153,605,602 |
+| HXB22_2 |  47,747,688  |  95,495,376 |
+| HXB22_3 |  53,874,756  |  107,749,512 |
+| HXB23_2 |  73,871,349  |  147,742,698 |
+| HXB23_3 |  61,351,148  |  122,702,296 |
+| HXB2-3 |  69,869,071  |  139,738,142 |
+| HXB24_2 |  64,542,378  |  129,084,756 |
+| HXB24_3 |  80,172,895  |  160,345,790 |
+| HXB25_3 |  63,688,521  |  127,377,042 |
+| HXB27_3 |  56,379,971  |  112,759,942 |
+| SHR_1a |  62,433,715  |  124,867,430 |
+| SHR_1b |  31,509,121  |  63,018,242 |
+| SHR_3 |  78,914,965  |  157,829,930 |
 
 
+Total Number of Paired End Reads: 1,440,334,553  
+Total Number of Read Fragments: 2,880,669,106    
+Average Number of Paired End Reads Per Sample: 60,013,940    
 
-Total Number of Paired End Reads:   
-Total Number of Read Fragments:    
-Average Number of Paired End Reads Per Sample:   
-
-2. Trim reads for adaptors and for quality 
+2. Trim reads for adaptors and for quality - DONE (step 1-3 completed simultaneously)
 ---------------
-
-```
-/home/mahaffey/trim_hisat.pbs
-```
-
 
 3. Characterize Trimmed Reads -
 ---------------
@@ -32,14 +53,39 @@ Trimmed Reads/Read Fragments
 
 | sample  | Number of Paired-End Reads | Number of Read Fragments | Average Read Fragment Length After Trimming (first read fragment) | Average Read Fragment Length After Trimming (second read fragment) | Number of Read Fragments After Trimming | Percent of Read Fragments That Remained After Trimming |
 |:-------:|:--------------------------:|:------------------------:|:-----------------------------------------------------------------:|:------------------------------------------------------------------:|:---------------------------------------:|:------------------------------------------------------:|
+| BNLx-3 |  42,123,703  |  84,247,406  | 99.6 | 99.7 |  84,195,622  | 99.9 |
+| BXH12_3 |  70,477,034  |  140,954,068  | 99.7 | 99.8 |  140,884,470  | 99.9 |
+| BXH13_2 |  43,736,640  |  87,473,280  | 98.3 | 98.4 |  87,412,784  | 99.9 |
+| BXH13_3 |  32,407,012  |  64,814,024  | 100.1 | 100.2 |  64,765,922  | 99.9 |
+| HXB1_2 |  67,126,034  |  134,252,068  | 99.5 | 99.5 |  133,907,958  | 99.7 |
+| HXB17_3 |  54,632,334  |  109,264,668  | 99.8 | 99.7 |  108,834,790  | 99.6 |
+| HXB18_2 |  62,032,833  |  124,065,666  | 99.9 | 99.8 |  123,869,548  | 99.8 |
+| HXB18_3 |  46,374,773  |  92,749,546  | 95.8 | 95.5 |  92,636,174  | 99.9 |
+| HXB20_2 |  72,685,443  |  145,370,886  | 100.0 | 99.9 |  145,160,096  | 99.9 |
+| HXB20_3 |  72,697,599  |  145,395,198  | 99.5 | 99.5 |  145,185,660  | 99.9 |
+| HXB21_2 |  54,882,769  |  109,765,538  | 100.0 | 100.0 |  109,589,716  | 99.8 |
+| HXB21_3 |  76,802,801  |  153,605,602  | 99.0 | 99.0 |  153,442,142  | 99.9 |
+| HXB22_2 |  47,747,688  |  95,495,376  | 99.7 | 99.7 |  95,387,022  | 99.9 |
+| HXB22_3 |  53,874,756  |  107,749,512  | 98.6 | 98.7 |  107,426,480  | 99.7 |
+| HXB23_2 |  73,871,349  |  147,742,698  | 99.8 | 99.8 |  147,593,812  | 99.9 |
+| HXB23_3 |  61,351,148  |  122,702,296  | 98.2 | 98.1 |  122,448,662  | 99.8 |
+| HXB2_3 |  69,869,071  |  139,738,142  | 99.7 | 99.7 |  139,639,412  | 99.9 |
+| HXB24_2 |  64,542,378  |  129,084,756  | 99.3 | 99.2 |  128,964,056  | 99.9 |
+| HXB24_3 |  80,172,895  |  160,345,790  | 99.5 | 99.4 |  160,114,860  | 99.9 |
+| HXB25_3 |  63,688,521  |  127,377,042  | 99.2 | 99.1 |  127,271,074  | 99.9 |
+| HXB27_3 |  56,379,971  |  112,759,942  | 99.5 | 99.5 |  112,622,772  | 99.9 |
+| SHR1a |  62,433,715  |  124,867,430  | 98.6 | 98.6 |  124,663,834  | 99.8 |
+| SHR1b |  31,509,121  |  63,018,242  | 99.7 | 99.6 |  62,951,726  | 99.9 |
+| SHR3 |  78,914,965  |  157,829,930  | 100.4 | 100.1 |  157,715,314  | 99.9 |
 
+  
+ 
+  
+Total Number of Paired End Reads After Trimming: 1,438,341,953     
+Total Number of Read Fragments After Trimming: 2,876,683,906    
+Average Number of Paired End Reads Per Sample After Trimming: 59,930,915  
 
-
-Total Number of Paired End Reads After Trimming:    
-Total Number of Read Fragments After Trimming:     
-Average Number of Paired End Reads Per Sample After Trimming:   
-
-4. Align to ribosomal RNA - Last samples are running
+4. Align to ribosomal RNA - DONE
 ---------------------------
 ```
 alignBatch.pbs
@@ -50,7 +96,35 @@ Proportion of Reads Aligned to rRNA
 
 | Sample  | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
+| BNLx-3 |  42,097,811  |  1,038,331  | 2.5 |  41,059,480 |
+| BXH12_3 |  70,442,235  |  1,285,412  | 1.8 |  69,156,823 |
+| BXH13_2 |  43,706,392  |  384,658  | 0.9 |  43,321,734 |
+| BXH13_3 |  32,382,961  |  800,097  | 2.5 |  31,582,864 |
+| HXB1_2 |  66,953,979  |  309,649  | 0.5 |  66,644,330 |
+| HXB17_3 |  54,417,395  |  606,948  | 1.1 |  53,810,447 |
+| HXB18_2 |  61,934,774  |  500,179  | 0.8 |  61,434,595 |
+| HXB18_3 |  46,318,087  |  1,080,210  | 2.3 |  45,237,877 |
+| HXB20_2 |  72,580,048  |  616,891  | 0.8 |  71,963,157 |
+| HXB20_3 |  72,592,830  |  1,173,350  | 1.6 |  71,419,480 |
+| HXB21_2 |  54,794,858  |  405,410  | 0.7 |  54,389,448 |
+| HXB21_3 |  76,721,071  |  2,512,391  | 3.3 |  74,208,680 |
+| HXB22_2 |  47,693,511  |  411,079  | 0.9 |  47,282,432 |
+| HXB22_3 |  53,713,240  |  1,908,063  | 3.6 |  51,805,177 |
+| HXB23_2 |  73,796,906  |  448,101  | 0.6 |  73,348,805 |
+| HXB23_3 |  61,224,331  |  1,094,024  | 1.8 |  60,130,307 |
+| HXB2_3 |  69,819,706  |  301,395  | 0.4 |  69,518,311 |
+| HXB24_2 |  64,482,028  |  2,213,509  | 3.4 |  62,268,519 |
+| HXB24_3 |  80,057,430  |  1,953,120  | 2.4 |  78,104,310 |
+| HXB25_3 |  63,635,537  |  1,958,610  | 3.1 |  61,676,927 |
+| HXB27_3 |  56,311,386  |  1,631,094  | 2.9 |  54,680,292 |
+| SHR1a |  62,331,917  |  1,230,420  | 2.0 |  61,101,497 |
+| SHR1b |  31,475,863  |  1,165,401  | 3.7 |  30,310,462 |
+| SHR3 |  78,857,657  |  1,460,660  | 1.9 |  77,396,997 |
 
+Total Number of Paired End Reads After Trimming: 1,411,852,951    
+Average Number of Paired End Reads Per Sample After Trimming: 58,827,206  
 
-
-5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) 
+5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - DONE
+--------------------------
+6. RSEM - Quantitation (Strain Specific Reconstructed Transcriptome) - DONE
+--------------------------
