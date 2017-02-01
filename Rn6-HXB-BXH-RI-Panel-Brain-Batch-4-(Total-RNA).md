@@ -58,9 +58,16 @@ This batch was subjected to 2 washes with riboZero.
 
 |  Sample | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-| BNLx_3 |  110,805,279  |  2,876,619  | 2.6 |  107,928,660  |
-| SHR_1 |  85,240,776  |  2,005,126  | 2.4 |  83,235,650 |
-| SHR_3 |  99,087,180  |  3,292,579  | 3.3 |  95,794,601 |
+| BNLx_3 |  110,805,279  |  916,133  | 0.8 |  109,889,146 |
+| SHR_1 |  85,240,776  |  564,030  | 0.7 |  84,676,746 |
+| SHR_3 |  99,087,180  |  675,827  | 0.7 |  98,411,353 |
+
+
+Total Number of Paired End Reads:  292,977,245    
+Average Number of Paired End Reads Per Sample: 97,659,082  
+
 
 5.RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - DONE
+---------------------------
+6.RSEM - Quantitation (Strain Specific Reconstructed Transcriptome) - DONE
 ---------------------------
