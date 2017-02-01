@@ -61,10 +61,10 @@ Trimmed Reads/Read Fragments
 | HXB7-3 |  66,141,678  |  132,283,356  | 99.7 | 99.6 |  131,897,734  | 99.7 |
 | SHR-1 |  57,756,580  |  115,513,160  | 98.8 | 98.6 |  114,856,140  | 99.4 |
 
-
-Total Number of Paired End Reads After Trimming:  805,968,629  
-Total Number of Read Fragments After Trimming:  1,611,937,258     
-Average Number of Paired End Reads Per Sample After Trimming:  57,569,188   
+ 
+Total Number of Paired End Reads After Trimming:  863,396,699   
+Total Number of Read Fragments After Trimming:  1,726,793,398      
+Average Number of Paired End Reads Per Sample After Trimming:  61,671,193    
 
 4. Align to ribosomal RNA - DONE
 ---------------------------
@@ -77,9 +77,28 @@ Proportion of Reads Aligned to rRNA
 
 | Sample  | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
+| HXB10-2 |  50,772,575  |  637,435  | 1.3 |  50,135,140 |
+| HXB10-3 |  67,153,599  |  737,733  | 1.1 |  66,415,866 |
+| HXB13-3 |  72,505,697  |  912,660  | 1.3 |  71,593,037 |
+| HXB1-3 |  66,858,121  |  671,026  | 1.0 |  66,187,095 |
+| HXB15-2 |  60,785,954  |  712,316  | 1.2 |  60,073,638 |
+| HXB15-3 |  72,958,382  |  1,018,769  | 1.4 |  71,939,613 |
+| HXB3-2 |  58,913,836  |  767,236  | 1.3 |  58,146,600 |
+| HXB3-3 |  64,227,764  |  518,844  | 0.8 |  63,708,920 |
+| HXB4-2 |  65,768,654  |  639,699  | 1.0 |  65,128,955 |
+| HXB4-3 |  60,760,666  |  561,445  | 0.9 |  60,199,221 |
+| HXB5-2 |  36,424,791  |  411,599  | 1.1 |  36,013,192 |
+| HXB5-3 |  66,601,681  |  776,623  | 1.2 |  65,825,058 |
+| HXB7-3 |  66,141,678  |  580,528  | 0.9 |  65,561,150 |
+| SHR-1 |  57,756,580  |  752,702  | 1.3 |  57,003,878 |
+
+ 
+Total Number of Paired End Reads: 857,931,363       
+Average Number of Paired End Reads Per Sample: 61,280,812   
 
 
-
-5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome)  
+5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome)  - DONE
+---------------------------
+6. RSEM - Quantitation (Strain Specific Reconstructed Transcriptome) - DONE
 ---------------------------
 
