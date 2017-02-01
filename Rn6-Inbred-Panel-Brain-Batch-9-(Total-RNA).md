@@ -9,11 +9,14 @@ Raw Reads/Read Fragments
 
 | sample  | Number of Paired-End Reads | Number of Read Fragments |
 |:-------:|:--------------------------:|:------------------------:|
+| Cop_1 |  70,984,992  |  141,969,984 |
+| F344_1 |  87,973,510  |  175,947,020 |
+| LEW_1 |  67,317,860  |  134,635,720 |
+| SHRSP_1 |  57,689,486  |  115,378,972 |
 
-
-Total Number of Paired End Reads:     
-Total Number of Read Fragments:      
-Average Number of Paired End Reads Per Sample:     
+Total Number of Paired End Reads: 283,965,848      
+Total Number of Read Fragments: 567,931,696       
+Average Number of Paired End Reads Per Sample: 70,991,462      
 
 2. Trim reads for adaptors and for quality - DONE
 ---------------
@@ -31,11 +34,15 @@ Trimmed Reads/Read Fragments
 
 | sample  | Number of Paired-End Reads | Number of Read Fragments | Average Read Fragment Length After Trimming (first read fragment) | Average Read Fragment Length After Trimming (second read fragment) | Number of Read Fragments After Trimming | Percent of Read Fragments That Remained After Trimming |
 |:-------:|:--------------------------:|:------------------------:|:-----------------------------------------------------------------:|:------------------------------------------------------------------:|:---------------------------------------:|:------------------------------------------------------:|
+| Cop_1 |  70,984,992  |  141,969,984  | 98.5 | 98.7 |  141,819,640  | 99.9 |
+| F344_1 |  87,973,510  |  175,947,020  | 96.2 | 96.6 |  175,724,430  | 99.9 |
+| LEW_1 |  67,317,860  |  134,635,720  | 95.5 | 94.7 |  134,388,582  | 99.8 |
+| SHRSP_1 |  57,689,486  |  115,378,972  | 99.3 | 99.2 |  115,181,360  | 99.8 |
 
 
-Total Number of Paired End Reads After Trimming:      
-Total Number of Read Fragments After Trimming:     
-Average Number of Paired End Reads Per Sample After Trimming:     
+Total Number of Paired End Reads After Trimming: 283,557,006       
+Total Number of Read Fragments After Trimming: 567,114,012      
+Average Number of Paired End Reads Per Sample After Trimming: 70,889,252      
 
 4. Align to ribosomal RNA - DONE
 ---------------------------
