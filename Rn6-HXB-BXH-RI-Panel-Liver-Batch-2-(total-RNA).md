@@ -94,32 +94,24 @@ Proportion of Reads Aligned to rRNA
 
 | Sample  | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-| BXH2 |  42,775,273  |  992,051  | 2.3 |  41,783,222 |
-| HXB10 |  46,941,747  |  1,001,366  | 2.1 |  45,940,381 |
-| HXB1 |  42,818,522  |  1,541,714  | 3.6 |  41,276,808 |
-| HXB15 |  53,443,809  |  1,531,987  | 2.9 |  51,911,822 |
-| HXB18 |  38,468,664  |  1,458,388  | 3.8 |  37,010,276 |
-| HXB20 |  53,408,926  |  1,245,503  | 2.3 |  52,163,423 |
-| HXB21 |  45,786,609  |  794,816  | 1.7 |  44,991,793 |
-| HXB22 |  38,660,060  |  1,024,631  | 2.7 |  37,635,429 |
-| HXB23 |  54,248,472  |  1,289,034  | 2.4 |  52,959,438 |
-| HXB24 |  48,325,150  |  1,179,511  | 2.4 |  47,145,639 |
-| HXB29 |  44,415,617  |  1,408,257  | 3.2 |  43,007,360 |
-| HXB31 |  47,786,908  |  1,145,100  | 2.4 |  46,641,808 |
-| HXB3 |  40,398,533  |  1,153,536  | 2.9 |  39,244,997 |
-| HXB4* **See note above** |  43,612,129  |   1,230,908   | 2.8 |   42,381,221    |
-| HXB5 |  49,214,553  |  1,365,210  | 2.8 |  47,849,343 |
-| SHR |  46,839,830  |  10,600,882  | 22.6 |  36,238,948 |
+| BXH2 |  42,775,273  |  238,939  | 0.6 |  42,536,334 |
+| HXB10 |  46,941,747  |  307,014  | 0.7 |  46,634,733 |
+| HXB1 |  42,818,522  |  468,886  | 1.1 |  42,349,636 |
+| HXB15 |  53,443,809  |  359,243  | 0.7 |  53,084,566 |
+| HXB18 |  38,468,664  |  428,115  | 1.1 |  38,040,549 |
+| HXB20 |  53,408,926  |  436,852  | 0.8 |  52,972,074 |
+| HXB21 |  45,786,609  |  273,654  | 0.6 |  45,512,955 |
+| HXB22 |  38,660,060  |  270,766  | 0.7 |  38,389,294 |
+| HXB23 |  54,248,472  |  325,636  | 0.6 |  53,922,836 |
+| HXB24 |  48,325,150  |  326,036  | 0.7 |  47,999,114 |
+| HXB29 |  44,415,617  |  316,398  | 0.7 |  44,099,219 |
+| HXB31 |  47,786,908  |  297,385  | 0.6 |  47,489,523 |
+| HXB3 |  40,398,533  |  467,038  | 1.2 |  39,931,495 |
+| HXB4 |  43,612,129  |  443,084  | 1.0 |  43,169,045 |
+| HXB5 |  49,214,553  |  509,479  | 1.0 |  48,705,074 |
+| SHR |  46,839,830  |  3,672,286  | 7.8 |  43,167,544 |
 
 5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - DONE
 ---------------------------
-```
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem1.pbs
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem2.pbs
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem3.pbs
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem4.pbs
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem5.pbs
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem6.pbs
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem7.pbs
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/RSEM/rsem8.pbs
-```
+6. RSEM - Quantitation (Strain Specific Reconstructed Transcriptome) - DONE
+---------------------------
