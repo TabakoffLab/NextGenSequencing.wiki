@@ -85,9 +85,8 @@ Average Number of Paired End Reads Per Sample After Trimming:   46,071,550
 4. Align to ribosomal RNA - DONE
 ---------------------------
 ```
-/storage/saba/Rat.RI.Liver.totalRNA.batch2/alignBatch.sh
+/storage/saba/Rat.RI.Liver.totalRNA.batch2/alignBatch.pbs
 ```
-**Note: HXB4 alignment to rRNA was handled slightly differently.**  It required adding the --no-novel-juncs argument.  Tophat crashes when no junctions are found and this sample had no junctions found.  All other totalRNA samples to date have not had this issue.
 
 Proportion of Reads Aligned to rRNA
 -----------------------------------
@@ -110,6 +109,10 @@ Proportion of Reads Aligned to rRNA
 | HXB4 |  43,612,129  |  443,084  | 1.0 |  43,169,045 |
 | HXB5 |  49,214,553  |  509,479  | 1.0 |  48,705,074 |
 | SHR |  46,839,830  |  3,672,286  | 7.8 |  43,167,544 |
+
+ 
+Total Number of Paired End Reads:  728,003,991     
+Average Number of Paired End Reads Per Sample: 45,500,249 
 
 5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - DONE
 ---------------------------
