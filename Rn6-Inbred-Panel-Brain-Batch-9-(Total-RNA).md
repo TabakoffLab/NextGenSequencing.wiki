@@ -55,11 +55,15 @@ Proportion of Reads Aligned to rRNA
 
 | Sample  | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
-
+| Cop_1 |  70,984,992  |  626,217  | 0.9 |  70,358,775 |
+| F344_1 |  87,973,510  |  15,524,750  | 17.6 |  72,448,760 |
+| LEW_1 |  67,317,860  |  11,624,468  | 17.3 |  55,693,392 |
+| SHRSP_1 |  57,689,486  |  6,987,647  | 12.1 |  50,701,839 |
+ 
  
 
-Total Number of Paired End Reads After Trimming:      
-Average Number of Paired End Reads Per Sample After Trimming:     
+Total Number of Paired End Reads After Trimming: 249,202,766    
+Average Number of Paired End Reads Per Sample After Trimming: 62,300,692      
 
 5. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - DONE
 ------------------
