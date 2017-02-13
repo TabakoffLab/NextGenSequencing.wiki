@@ -76,14 +76,16 @@ Total Number of Paired End Reads After Trimming: 1,365,724,363
 Total Number of Read Fragments After Trimming: 2,731,448,726      
 Average Number of Paired End Reads Per Sample After Trimming:  68,286,218     
 
-4. Align to ribosomal RNA - DONE
+4. Align to ribosomal RNA* - DONE
 ---------------------------
 ```
 alignBatch.pbs
 ```
+*re-aligned calling alignrRNA_bowtie2.sh instead of alignrRNA_hisat.sh
 
-Proportion of Reads Aligned to rRNA
+Proportion of Reads Aligned to rRNA*
 -----------------------------------
+*alignment with Bowtie2 after problems with Hisat2 alignment to rRNA.
 
 | Sample | Lane | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
 |:-------:|:-------:|:-----------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------:|:----------------------------------------------:|
