@@ -73,7 +73,7 @@ Total Number of Paired End Reads After Trimming: 1,073,302,262
 Total Number of Read Fragments After Trimming:  2,146,604,524        
 Average Number of Paired End Reads Per Sample After Trimming: 67,081,391           
 
-3. Align to ribosomal RNA - DONE
+3. Align to ribosomal RNA - Bowtie2 - DONE
 ---------------------------
 ```
 /storage/udenver/mahaffey/Rat.RI.Liver.totalRNA.batch8/alignBatch.p1.pbs
@@ -82,7 +82,7 @@ Average Number of Paired End Reads Per Sample After Trimming: 67,081,391
 /storage/udenver/mahaffey/Rat.RI.Liver.totalRNA.batch8/alignBatch.pbs
 ```
 
-Proportion of Reads Aligned to rRNA
+Proportion of Reads Aligned to rRNA - Bowtie2 results
 -----------------------------------
 
 | Sample | Number of Paired-End Reads After Trimming | Number of Paired-End Reads with at Least One Fragment Aligned to rRNA | Percent of Paired-End Reads Aligned to rRNA | Number of Paired-End Reads NOT Aligned to rRNA |
