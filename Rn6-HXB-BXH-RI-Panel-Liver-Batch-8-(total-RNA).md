@@ -107,8 +107,8 @@ Proportion of Reads Aligned to rRNA
 Total Number of Paired End Reads After Trimming: 883,517,383            
 Average Number of Paired End Reads Per Sample After Trimming: 55,219,836   
 
-4. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - DONE
+4. RSEM - Quantitation (Strain Specific Ensembl Transcriptome) - Not running yet
 ---------------------------
 
-5. RSEM - Quantitation (Strain Specific Reconstructed Transcriptome) - DONE
+5. RSEM - Quantitation (Strain Specific Reconstructed Transcriptome) - RUNNING
 ---------------------------
