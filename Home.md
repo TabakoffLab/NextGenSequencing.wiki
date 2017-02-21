@@ -56,6 +56,7 @@ Rat Liver
       5. [[Rn6 HXB BXH RI Panel Liver Batch 5 (total RNA)]]
       6. [[Rn6 HXB BXH RI Panel Liver Batch 6 (total RNA)]]
       7. [[Rn6 HXB BXH RI Panel Liver Batch 7 (total RNA)]]
+      8. [[Rn6 HXB BXH RI Panel Liver Batch 8 (total RNA)]]
     2. Small RNA - Males
       1. [[Rn6 HXB BXH RI Panel Liver Batch 1 (small RNA)]]
       2. [[Rn6 HXB BXH RI Panel Liver Batch 2 (small RNA)]]
