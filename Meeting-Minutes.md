@@ -1,3 +1,32 @@
+## September 8, 2017
+
+### Current status of HRDP
+
+1. Small RNA still needs one/two batches (59 samples) to complete 3 biological replicates across liver/brain
+2. Total RNA done for 43 strains / 3 biological replicates - need to add the redo samples
+
+### To be done soon to complete data for 43 strains:
+ - incorporate redos
+ - missing smRNA batches (waiting on PO)
+ - COP DNA-Seq
+
+### To be done to complete database:
+ - inbred reconstructions (Harry)
+ - HRDP methods for eQTL, heritability, co-expression (Lauren)
+ - algorithm for identifying protein-coding capacity
+
+### Unique characteristics of our total RNA database
+- strandedness
+- isoforms
+- liver/brain
+- non-coding
+- heritability
+- genetic correlations
+
+### Possible paper focus
+1. Protein-coding vs non-coding - heritability; connectivity; substrains
+2. Genetic vs. tissue driven diff - expression; characteristics; co-expression; substrain
+
 ## September 1, 2017
 
 The goal of this meeting was to discuss the status of the HRDP sequencing.
